@@ -500,7 +500,7 @@ export default function Home() {
                     }`}>{t('contact.contactInfo')}</h3>
                     <div className="space-y-4">
                       {[
-                        { icon: FaEnvelope, label: "E-posta", value: "kemal@example.com" },
+                        { icon: FaEnvelope, label: "E-posta", value: "ttnckemal@gmail.com" },
                         { icon: FaGithub, label: "GitHub", value: "github.com/kemal" },
                         { icon: FaLinkedin, label: "LinkedIn", value: "linkedin.com/in/kemal38" }
                       ].map((contact, index) => (
