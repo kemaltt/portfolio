@@ -105,7 +105,7 @@ The project uses Tailwind CSS for styling. Customize the design by modifying the
 
 ## 📧 Contact
 
-- **Email:** kemal@example.com
+- **Email:** ttnckemal@gmail.com
 - **LinkedIn:** [linkedin.com/in/kemal38](https://www.linkedin.com/in/kemal38)
 - **GitHub:** [github.com/kemaltt](https://github.com/kemaltt)
 
